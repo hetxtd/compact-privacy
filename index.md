@@ -2,6 +2,8 @@
 
 **Effective date: 22 October 2026**
 
+**Last updated: 23 December 2026**
+
 Compact is an iPhone makeup mirror application developed by **Hakam Solutions Ltd**.
 
 We believe your reflection is personal. Compact is designed to provide an illuminated mirror and beauty tools without requiring an account.
@@ -15,6 +17,10 @@ Camera frames and estimated facial landmarks are processed locally on your devic
 Compact keeps recent camera images and estimated facial landmarks temporarily in memory for the mirror, guidance, picture-in-picture and Freeze. Freeze ends when you return to Live or leave the active mirror. Processing buffers and framework caches may remain temporarily in memory until replaced or released.
 
 Compact does not save mirror frames or facial landmarks to its own persistent storage, automatically save them to Photos, or upload them to Hakam Solutions Ltd.
+
+## Capture and Save to Photos
+
+When you tap Capture, Compact holds the still image temporarily in memory so you can inspect it. If you tap Save to Photos and grant add-only Photos access, Compact adds the original image to your Apple Photos library. Compact does not upload the image to Hakam Solutions Ltd. If you have iCloud Photos enabled, Apple may sync the saved image according to your device settings. You can manage or delete saved images in Photos.
 
 ## Microphone and voice commands
 
@@ -45,6 +51,8 @@ The current application does not contain third-party advertising or behavioural 
 Compact does not use your camera images, facial landmarks or microphone audio for advertising or behavioural profiling.
 
 ## Support enquiries
+
+See [Compact support](./support/) for help with using the app.
 
 If you contact Hakam Solutions Ltd, we may process your email address and the information you provide to respond to your enquiry.
 
